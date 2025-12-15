@@ -1,4 +1,4 @@
-# Aplicación de Planificación Inteligente de Rutas Moteras
+# - Aplicación de Planificación Inteligente de Rutas Moteras
 
 Este repositorio contiene el desarrollo del **Trabajo de Fin de Grado (TFG)** del ciclo formativo de **Desarrollo de Aplicaciones Multiplataforma (DAM)**.
 
@@ -8,7 +8,19 @@ La aplicación permitirá generar rutas optimizadas en función de criterios com
 
 Este proyecto se plantea como una solución práctica, realista y alineada con las competencias adquiridas durante el ciclo formativo, poniendo especial énfasis en la organización del desarrollo, la calidad del código y la usabilidad de la aplicación.
 
-# RA2 – Definición, análisis y viabilidad del proyecto
+---
+
+## - Vista previa / Concepto visual de la aplicación
+
+A continuación se muestra una imagen representativa del concepto visual de la aplicación, utilizada como referencia inicial para el diseño de la interfaz y la experiencia de usuario.
+
+> *La imagen es orientativa y podrá evolucionar a lo largo del desarrollo del proyecto. (si no se ve, contactar conmigo)*
+
+![Concepto visual de la aplicación de rutas moteras](https://www.figma.com/make/Y5uzF4RXnYS0wwQJC9Pnpp/Interfaz-M%C3%B3vil-Rutas-Motera?node-id=0-1&t=zEVcOAdeprdFgsNB-1)
+
+---
+
+# - RA2 – Definición, análisis y viabilidad del proyecto
 
 ## a) Recopilación de información relativa a los aspectos del proyecto
 
@@ -52,15 +64,13 @@ Asimismo, el alcance del proyecto se ha definido de forma realista, priorizando 
 
 El proyecto se estructura en una serie de fases que permiten una organización progresiva del trabajo:
 
-1. **Análisis de requisitos**, donde se definirán las funcionalidades principales y secundarias de la aplicación.
-2. **Diseño del sistema**, incluyendo la arquitectura general, los flujos de navegación y el diseño de la interfaz.
-3. **Desarrollo de la aplicación móvil**, implementando la lógica de negocio y la interacción con el usuario.
-4. **Integración de servicios de mapas y rutas**, encargada del cálculo y visualización de recorridos.
-5. **Implementación del sistema de recomendación**, orientado a la personalización de las rutas.
-6. **Pruebas y validación**, verificando el correcto funcionamiento del sistema.
-7. **Documentación final**, donde se recogerá todo el proceso de desarrollo y las decisiones tomadas.
-
-Estas fases permiten una planificación ordenada y facilitan el control del progreso del proyecto.
+1. **Análisis de requisitos**
+2. **Diseño del sistema**
+3. **Desarrollo de la aplicación móvil**
+4. **Integración de servicios de mapas y rutas**
+5. **Implementación del sistema de recomendación**
+6. **Pruebas y validación**
+7. **Documentación final**
 
 ---
 
@@ -83,80 +93,62 @@ Desarrollar una aplicación móvil que permita a los motoristas planificar rutas
 
 ## e) Determinación de las actividades necesarias para el desarrollo del proyecto
 
-Para la correcta ejecución del proyecto se han identificado las siguientes actividades:
-
 - Investigación y análisis funcional del sistema.
 - Diseño de la arquitectura de la aplicación.
-- Diseño de la experiencia de usuario y las pantallas principales.
-- Desarrollo del frontend de la aplicación móvil.
-- Integración de APIs externas para mapas y rutas.
+- Diseño de la experiencia de usuario.
+- Desarrollo del frontend móvil.
+- Integración de APIs externas.
 - Desarrollo del sistema de recomendación.
-- Pruebas funcionales y de usabilidad.
-- Corrección de errores y mejoras.
-- Elaboración de la documentación técnica y funcional.
-
-Estas actividades cubren todas las etapas necesarias para obtener un producto funcional.
+- Pruebas y mejoras.
+- Documentación técnica y funcional.
 
 ---
 
 ## f) Previsión de los recursos materiales y personales necesarios
 
 ### Recursos materiales
-
-- Ordenador personal para el desarrollo del proyecto.
-- Dispositivo móvil Android para pruebas reales.
+- Ordenador personal.
+- Dispositivo móvil Android.
 - Conexión a Internet.
 - Herramientas de desarrollo y control de versiones.
-- Servicios externos de mapas y geolocalización.
+- Servicios de mapas y geolocalización.
 
 ### Recursos personales
-
-- El alumno, que asume las funciones de análisis, diseño, desarrollo, pruebas y documentación del proyecto.
-
-El proyecto se desarrolla de forma individual, lo que facilita la toma de decisiones y la coherencia del desarrollo.
+- El alumno como responsable del desarrollo completo del proyecto.
 
 ---
 
 ## g) Identificación de las necesidades de financiación
 
-Las necesidades de financiación del proyecto son mínimas, ya que:
-
-- Se utilizan herramientas de desarrollo gratuitas o con licencias educativas.
-- El desarrollo se realiza con recursos propios.
-- Los servicios externos utilizados cuentan con planes gratuitos o de bajo coste.
-- No se requiere inversión en hardware adicional.
-
-Por tanto, el proyecto resulta económicamente viable y adecuado al contexto académico en el que se desarrolla.
+Las necesidades de financiación del proyecto son mínimas, ya que se utilizan herramientas gratuitas, recursos propios y servicios con planes gratuitos o de bajo coste.
 
 ---
 
-## 🛠️ Tecnologías previstas
-
-Para el desarrollo del proyecto se prevé el uso de las siguientes tecnologías y herramientas:
+## - Tecnologías previstas
 
 ### Aplicación móvil
-- **Android nativo**  
-- **Kotlin** como lenguaje principal
-- Arquitectura basada en buenas prácticas (MVVM u otra similar)
-- Diseño de interfaces orientado a la usabilidad
+- **Android nativo**
+- **Kotlin**
+- Arquitectura MVVM
+- Interfaces centradas en la usabilidad
 
 ### Mapas y geolocalización
-- APIs de mapas y cálculo de rutas
-- Uso de GPS para localización del usuario
-- Representación visual de rutas y puntos de interés
+- APIs de mapas y rutas
+- GPS
+- Visualización de recorridos y puntos de interés
 
 ### Backend y lógica de negocio
-- Servicios web para la gestión de datos de rutas y preferencias
-- Persistencia de datos de usuario
-- Comunicación cliente-servidor mediante APIs REST
+- Servicios web
+- Persistencia de datos
+- APIs REST
 
 ### Sistema de recomendación
-- Algoritmos de recomendación sencillos basados en preferencias del usuario
-- Sistemas de puntuación o reglas de decisión
-- Posible evolución hacia técnicas básicas de inteligencia artificial
+- Reglas de decisión
+- Sistemas de puntuación
+- Evolución hacia IA básica
 
 ### Herramientas de desarrollo
 - **Android Studio**
-- **Git y GitHub** para control de versiones
-- Herramientas de documentación en Markdown
-- Emuladores y dispositivos físicos para pruebas
+- **Git / GitHub**
+- Markdown
+- Emuladores y dispositivos físicos
